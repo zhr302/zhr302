@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "com.huanjian.band11.words",
+    "restype": "quick_app",
+    "name": "环间背单词",
+    "description": "为小米手环 11 设计的第三方 Vela JS 快应用，把整套背词流程搬上 212×520 跑道屏，课间抬手就能过一遍今天的词。\n内置分级词库 2537 条（2026 人教版英语 6 册 + 小学 3 段 + 课外 2 本，共 11 册），其中 790 条为 2026 人教版（2024 新课标修订）英语分单元核心词，课内 6 册与年级模式按该版教材的 6 册 44 单元口径调用；1546 条带音标，477 条附常用搭配；中文释义、音标与搭配全部自编。书库模式 / 年级模式二选一，每日 5–30 词，课内课外 5:1 组卷，自动混入 1/2/4/7/15 天到期复习词。\n背诵有总览与单个双视图，总览里双击词条看详情；「已背好 / 已完成」用琥珀橙与青绿区分，每次点按都有震动反馈。5 种练习：中→英四选一、英→中四选一、中英配对、字母块拼词、5×6 放大版自绘 A–Z 键盘拼写。另有查单词即时检索、词库浏览、结算与错词复习。",
+    "preview": [
+      "media/环间背单词-预览2-总览双色.png",
+      "media/环间背单词-预览4-中英配对.png",
+      "media/环间背单词-预览3-键盘拼写.png",
+      "media/环间背单词-宣传方图.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/环间背单词-宣传头图.png",
+    "author": [
+      {
+        "name": "zhr302",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.huanjian.band11.words.debug.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
